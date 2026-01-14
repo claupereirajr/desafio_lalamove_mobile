@@ -11,3 +11,7 @@ class LocalStorageException extends AppException {
 class EmptyLocalStorageException extends AppException {
   const EmptyLocalStorageException(super.message, [super.stackTrace]);
 }
+
+class ApiException extends AppException {
+  const ApiException(super.message, [super.stackTrace]);
+}

@@ -6,16 +6,6 @@ part of 'deliveries.dart';
 // JsonSerializableGenerator
 // **************************************************************************
 
-_DeliveriesList _$DeliveriesListFromJson(Map<String, dynamic> json) =>
-    _DeliveriesList(
-      deliveries: (json['deliveries'] as List<dynamic>)
-          .map((e) => Delivery.fromJson(e as Map<String, dynamic>))
-          .toList(),
-    );
-
-Map<String, dynamic> _$DeliveriesListToJson(_DeliveriesList instance) =>
-    <String, dynamic>{'deliveries': instance.deliveries};
-
 _Delivery _$DeliveryFromJson(Map<String, dynamic> json) => _Delivery(
   id: json['id'] as String,
   remarks: json['remarks'] as String,
